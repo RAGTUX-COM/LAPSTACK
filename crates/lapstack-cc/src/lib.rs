@@ -11,7 +11,7 @@ use std::io::Cursor;
 use std::str::FromStr;
 use std::time::Duration;
 
-use c2pa::{Builder, create_signer, crypto::raw_signature::SigningAlg};
+use c2pa::{Builder, SigningAlg, create_signer};
 use p256::ecdsa::{DerSignature, SigningKey};
 use p256::elliptic_curve::Generate;
 use p256::pkcs8::EncodePrivateKey;
@@ -95,8 +95,7 @@ pub fn make_cert(name: &str, now_secs: f64) -> Result<Vec<JsValue>, JsValue> {
 /// signed with the certificate and key from `make_cert`; returns the new file.
 pub fn sign_bytes(bytes: &[u8], mime: &str, manifest_json: &str, cert_pem: &str, key_pem: &str) -> Result<Vec<u8>, String> {
     let signer = create_signer::from_keys(cert_pem.as_bytes(), key_pem.as_bytes(), SigningAlg::Es256, None).map_err(|x| x.to_string())?;
-    #[allow(deprecated)]
-    let mut builder = Builder::from_json(manifest_json).map_err(|x| x.to_string())?;
+    let mut builder = Builder::default().with_definition(manifest_json).map_err(|x| x.to_string())?;
     let mut src = Cursor::new(bytes);
     let mut dst = Cursor::new(Vec::with_capacity(bytes.len() + 64 * 1024));
     builder.sign(&*signer, mime, &mut src, &mut dst).map_err(|x| x.to_string())?;
@@ -122,8 +121,7 @@ mod tests {
         let manifest = r#"{"claim_generator_info":[{"name":"lapstack","version":"0.1.0"}],"title":"test.png","assertions":[{"label":"c2pa.actions","data":{"actions":[{"action":"c2pa.created","digitalSourceType":"http://cv.iptc.org/newscodes/digitalsourcetype/compositeCapture"}]}}]}"#;
         let out = super::sign_bytes(&png, "image/png", manifest, &c, &k).unwrap();
         assert!(out.len() > png.len());
-        #[allow(deprecated)]
-        let reader = c2pa::Reader::from_stream("image/png", std::io::Cursor::new(out)).unwrap();
+        let reader = c2pa::Reader::default().with_stream("image/png", std::io::Cursor::new(out)).unwrap();
         let report = reader.to_string();
         assert!(report.contains("\"claimSignature.validated\""), "{report}");
         assert!(report.contains("\"validation_state\": \"Valid\""), "{report}");

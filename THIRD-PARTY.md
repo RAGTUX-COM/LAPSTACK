@@ -10,7 +10,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 
 ## Crates, by the license lapstack takes them under
 
-### MIT (428)
+### MIT (419)
 
 - **abnf 0.13.0** <https://github.com/duesee/abnf> — offered as `MIT OR Apache-2.0`: Copyright (c) 2020 Damian Poddebniak
 - **abnf-core 0.5.0** <https://github.com/duesee/abnf-core> — offered as `MIT OR Apache-2.0`: Copyright (c) 2020 Damian Poddebniak
@@ -29,9 +29,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **atree 0.5.4** <https://github.com/macthecadillac/atree>: Copyright (c) 2019-2026 Mac Lee
 - **autocfg 1.5.1** <https://github.com/cuviper/autocfg> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2018 Josh Stone
 - **backtrace 0.3.76** <https://github.com/rust-lang/backtrace-rs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 Alex Crichton
-- **base16ct 0.2.0** <https://github.com/RustCrypto/formats/tree/master/base16ct> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2014 Steve "Sc00bz" Thomas (steve at tobtu dot com); Copyright (c) 2022 The RustCrypto Project Developers
 - **base16ct 1.0.0** <https://github.com/RustCrypto/formats> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2014 Steve "Sc00bz" Thomas (steve at tobtu dot com); Copyright (c) 2022-2025 The RustCrypto Project Developers
-- **base64 0.22.1** <https://github.com/marshallpierce/rust-base64> — offered as `MIT OR Apache-2.0`: Copyright (c) 2015 Alice Maz
 - **base64 0.23.1** <https://github.com/marshallpierce/rust-base64> — offered as `MIT OR Apache-2.0`: Copyright (c) 2025 Alice Maz, Marshall Pierce
 - **base64ct 1.8.3** <https://github.com/RustCrypto/formats> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2014 Steve "Sc00bz" Thomas (steve at tobtu dot com); Copyright (c) 2021-2025 The RustCrypto Project Developers
 - **bit-set 0.11.1** <https://github.com/contain-rs/bit-vec> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2023 The Rust Project Developers
@@ -57,12 +55,14 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **byteorder-lite 0.1.0** <https://github.com/image-rs/byteorder-lite> — offered as `Unlicense OR MIT`: Copyright (c) 2015 Andrew Gallant
 - **byteordered 0.6.0** <https://github.com/Enet4/byteordered> — offered as `MIT OR Apache-2.0`: Copyright (c) 2018 byteordered developers
 - **bytes 1.12.1** <https://github.com/tokio-rs/bytes>: Copyright (c) 2018 Carl Lerche
-- **c2pa 0.90.22** <https://github.com/contentauth/c2pa-rs> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
-- **c2pa_cbor 0.77.4** <https://github.com/contentauth/c2pa-cbor> — offered as `MIT OR Apache-2.0`: Copyright 2026 Adobe
+- **c2pa 0.92.8** <https://github.com/contentauth/c2pa-rs> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
+- **c2pa_cbor 0.78.2** <https://github.com/contentauth/c2pa-cbor> — offered as `MIT OR Apache-2.0`: Copyright 2026 Adobe
+- **c2pa_raw_crypto 0.3.0** <https://github.com/contentauth/c2pa_raw_crypto> — offered as `MIT OR Apache-2.0`: Copyright 2026 Adobe
 - **cc 1.4.7** <https://github.com/rust-lang/cc-rs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 Alex Crichton
 - **cc-traits 2.0.0** <https://github.com/timothee-haudebourg/cc-traits> — offered as `MIT/Apache-2.0`: no copyright line in the package's license files
 - **cfg-if 1.0.5** <https://github.com/rust-lang/cfg-if> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 Alex Crichton
 - **cfg_aliases 0.2.2** <https://github.com/katharostech/cfg_aliases>: Copyright (c) 2020 Katharos Technology
+- **chacha20 0.10.2** <https://github.com/RustCrypto/stream-ciphers> — offered as `MIT OR Apache-2.0`: Copyright (c) 2019-2026 The RustCrypto Project Developers
 - **chrono 0.4.45** <https://github.com/chronotope/chrono> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014, Kang Seonghoon.
 - **cmov 0.5.4** <https://github.com/RustCrypto/utils> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2022-2026 The RustCrypto Project Developers
 - **concurrent-queue 2.5.0** <https://github.com/smol-rs/concurrent-queue> — offered as `Apache-2.0 OR MIT`: no copyright line in the package's license files
@@ -80,7 +80,6 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **crossbeam-epoch 0.9.21** <https://github.com/crossbeam-rs/crossbeam> — offered as `MIT OR Apache-2.0`: Copyright (c) 2019 The Crossbeam Project Developers
 - **crossbeam-utils 0.8.23** <https://github.com/crossbeam-rs/crossbeam> — offered as `MIT OR Apache-2.0`: Copyright (c) 2019 The Crossbeam Project Developers
 - **crunchy 0.2.4** <https://github.com/eira-fransham/crunchy>: Copyright 2017-2023 Eira Fransham.
-- **crypto-bigint 0.5.5** <https://github.com/RustCrypto/crypto-bigint> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021 The RustCrypto Project Developers
 - **crypto-bigint 0.7.12** <https://github.com/RustCrypto/crypto-bigint> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021-2026 The RustCrypto Project Developers
 - **crypto-common 0.1.6** <https://github.com/RustCrypto/traits> — offered as `MIT OR Apache-2.0`: Copyright (c) 2021 RustCrypto Developers
 - **crypto-common 0.2.2** <https://github.com/RustCrypto/traits> — offered as `MIT OR Apache-2.0`: Copyright (c) 2021-2026 RustCrypto Developers
@@ -107,11 +106,9 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **displaydoc 0.2.7** <https://github.com/yaahc/displaydoc> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **document-features 0.2.12** <https://github.com/slint-ui/document-features> — offered as `MIT OR Apache-2.0`: Copyright (c) 2020 Olivier Goffart <ogoffart@sixtyfps.io>
 - **dyn-clone 1.0.20** <https://github.com/dtolnay/dyn-clone> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
-- **ecdsa 0.16.9** <https://github.com/RustCrypto/signatures/tree/master/ecdsa> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2022 RustCrypto Developers
 - **ecdsa 0.17.1** <https://github.com/RustCrypto/signatures> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2026 RustCrypto Developers
-- **ed25519 2.2.3** <https://github.com/RustCrypto/signatures/tree/master/ed25519> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2023 RustCrypto Developers
+- **ed25519 3.0.0** <https://github.com/RustCrypto/signatures> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2026 RustCrypto Developers
 - **either 1.18.0** <https://github.com/rayon-rs/either> — offered as `MIT OR Apache-2.0`: Copyright (c) 2015
-- **elliptic-curve 0.13.8** <https://github.com/RustCrypto/traits/tree/master/elliptic-curve> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2022 RustCrypto Developers
 - **elliptic-curve 0.14.3** <https://github.com/RustCrypto/traits> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2026 RustCrypto Developers
 - **enumn 0.1.14** <https://github.com/dtolnay/enumn> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **equivalent 1.0.2** <https://github.com/indexmap-rs/equivalent> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2016--2023
@@ -119,9 +116,8 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **fastrand 2.5.0** <https://github.com/smol-rs/fastrand> — offered as `Apache-2.0 OR MIT`: no copyright line in the package's license files
 - **fax 0.2.7** <https://github.com/pdf-rs/fax>: Copyright © 2021 The pdf-rs contributers.
 - **fdeflate 0.3.7** <https://github.com/image-rs/fdeflate> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
-- **ff 0.13.1** <https://github.com/zkcrypto/ff> — offered as `MIT/Apache-2.0`: Copyright (c) 2017 Sean Bowe
 - **ff 0.14.0** <https://github.com/zkcrypto/ff> — offered as `MIT/Apache-2.0`: Copyright (c) 2017 Sean Bowe
-- **fiat-crypto 0.2.9** <https://github.com/mit-plv/fiat-crypto> — offered as `MIT OR Apache-2.0 OR BSD-1-Clause`: Copyright 2015-2020 the fiat-crypto authors (see the AUTHORS file); Copyright (c) 2015-2020 the fiat-crypto authors (see the AUTHORS file); Copyright (c) 2015-2020 the fiat-crypto authors (see the AUTHORS file).
+- **fiat-crypto 0.3.0** <https://github.com/mit-plv/fiat-crypto> — offered as `MIT OR Apache-2.0 OR BSD-1-Clause`: Copyright 2015-2020 the fiat-crypto authors (see the AUTHORS file); Copyright (c) 2015-2020 the fiat-crypto authors (see the AUTHORS file); Copyright (c) 2015-2020 the fiat-crypto authors (see the AUTHORS file).
 - **find-msvc-tools 0.1.13** <https://github.com/rust-lang/cc-rs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 Alex Crichton
 - **flate2 1.1.11** <https://github.com/rust-lang/flate2-rs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014-2026 Alex Crichton
 - **form_urlencoded 1.2.2** <https://github.com/servo/rust-url> — offered as `MIT OR Apache-2.0`: Copyright (c) 2013-2016 The rust-url developers
@@ -138,7 +134,6 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **gimli 0.32.3** <https://github.com/gimli-rs/gimli> — offered as `MIT OR Apache-2.0`: Copyright (c) 2015 The Rust Project Developers
 - **glob 0.3.4** <https://github.com/rust-lang/glob> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 The Rust Project Developers
 - **gpu-allocator 0.28.0** <https://github.com/Traverse-Research/gpu-allocator> — offered as `MIT OR Apache-2.0`: Copyright 2021 Traverse Research B.V.; Copyright (c) 2021 Traverse Research B.V.
-- **group 0.13.0** <https://github.com/zkcrypto/group> — offered as `MIT/Apache-2.0`: no copyright line in the package's license files
 - **group 0.14.0** <https://github.com/zkcrypto/group> — offered as `MIT/Apache-2.0`: no copyright line in the package's license files
 - **half 2.7.1** <https://github.com/VoidStarKat/half-rs> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **hashbrown 0.12.3** <https://github.com/rust-lang/hashbrown> — offered as `MIT OR Apache-2.0`: Copyright (c) 2016 Amanieu d'Antras
@@ -147,14 +142,12 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **heck 0.5.0** <https://github.com/withoutboats/heck> — offered as `MIT OR Apache-2.0`: Copyright (c) 2015 The Rust Project Developers
 - **hex 0.4.3** <https://github.com/KokaKiwi/rust-hex> — offered as `MIT OR Apache-2.0`: Copyright {yyyy} {name of copyright owner}; Copyright (c) 2013-2014 The Rust Project Developers.; Copyright (c) 2015-2020 The rust-hex Developers
 - **hex_fmt 0.3.0** <https://github.com/poanetwork/hex_fmt> — offered as `MIT/Apache-2.0`: Copyright (c) 2018, POA Networks, Ltd.
-- **hkdf 0.12.4** <https://github.com/RustCrypto/KDFs/> — offered as `MIT OR Apache-2.0`: Copyright (c) 2015-2018 Vlad Filippov; Copyright (c) 2018-2021 RustCrypto Developers
-- **hmac 0.12.1** <https://github.com/RustCrypto/MACs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2017 Artyom Pavlov
 - **hmac 0.13.0** <https://github.com/RustCrypto/MACs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2017 Artyom Pavlov
 - **http 1.5.0** <https://github.com/hyperium/http> — offered as `MIT OR Apache-2.0`: Copyright 2017 http-rs authors; Copyright (c) 2017 http-rs authors
 - **hybrid-array 0.4.15** <https://github.com/RustCrypto/hybrid-array> — offered as `MIT OR Apache-2.0`: Copyright (c) 2022-2026 The RustCrypto Project Developers
 - **iana-time-zone 0.1.65** <https://github.com/strawlab/iana-time-zone> — offered as `MIT OR Apache-2.0`: Copyright 2020 Andrew Straw; Copyright (c) 2020 Andrew D. Straw
 - **iana-time-zone-haiku 0.1.2** <https://github.com/strawlab/iana-time-zone> — offered as `MIT OR Apache-2.0`: Copyright 2020 Andrew Straw; Copyright (c) 2020 Andrew D. Straw
-- **id3 1.17.1** <https://codeberg.org/polyfloyd/rust-id3>: Copyright (c) 2014-2017 James Hurst
+- **id3 1.17.6** <https://codeberg.org/polyfloyd/rust-id3>: Copyright (c) 2014-2017 James Hurst
 - **ident_case 1.0.1** <https://github.com/TedDriggs/ident_case> — offered as `MIT/Apache-2.0`: no copyright line in the package's license files
 - **idna 1.1.0** <https://github.com/servo/rust-url/> — offered as `MIT OR Apache-2.0`: Copyright (c) 2013-2025 The rust-url developers
 - **idna_adapter 1.2.2** <https://github.com/hsivonen/idna_adapter> — offered as `Apache-2.0 OR MIT`: Copyright (c) The rust-url developers
@@ -209,6 +202,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **multiversion-macros 0.8.0** <https://github.com/calebzulawski/multiversion> — offered as `MIT OR Apache-2.0`: Copyright 2019 Caleb Zulawski
 - **naga 31.0.1** <https://github.com/gfx-rs/wgpu> — offered as `MIT OR Apache-2.0`: Copyright (c) 2026 The gfx-rs developers
 - **naga-types 31.0.1** <https://github.com/gfx-rs/wgpu> — offered as `MIT OR Apache-2.0`: Copyright (c) 2026 The gfx-rs developers
+- **nix 0.32.0** <https://github.com/nix-rust/nix>: Copyright (c) 2015 Carl Lerche + nix-rust Authors
 - **no_std_io2 0.9.4** <https://github.com/wcampbell0x2a/no-std-io2> — offered as `Apache-2.0 OR MIT`: Copyright {yyyy} {name of copyright owner}; Copyright (c) 2020-2021  Brendan Molloy <brendan@bbqsrc.net>
 - **nom 7.1.3** <https://github.com/Geal/nom>: Copyright (c) 2014-2019 Geoffroy Couprie
 - **non-empty-string 0.2.6** <https://github.com/MidasLamb/non-empty-string> — offered as `MIT OR Apache-2.0`: Copyright 2021 Midas Lambrichts; Copyright (c) 2021 Midas Lambrichts
@@ -236,16 +230,15 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **oid-registry 0.8.1** <https://github.com/rusticata/oid-registry.git> — offered as `MIT OR Apache-2.0`: Copyright (c) 2017 Pierre Chifflier
 - **once_cell 1.21.4** <https://github.com/matklad/once_cell> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **ordered-float 5.5.0** <https://github.com/reem/rust-ordered-float>: Copyright (c) 2015 Jonathan Reem
-- **p256 0.13.2** <https://github.com/RustCrypto/elliptic-curves/tree/master/p256> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2023 RustCrypto Developers
 - **p256 0.14.0** <https://github.com/RustCrypto/elliptic-curves> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2026 RustCrypto Developers
-- **p384 0.13.1** <https://github.com/RustCrypto/elliptic-curves/tree/master/p384> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2021 RustCrypto Developers
-- **p521 0.13.3** <https://github.com/RustCrypto/elliptic-curves/tree/master/p521> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2022 RustCrypto Developers
+- **p384 0.14.0** <https://github.com/RustCrypto/elliptic-curves> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2021 RustCrypto Developers
+- **p521 0.14.1** <https://github.com/RustCrypto/elliptic-curves> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2026 RustCrypto Developers
 - **parking_lot 0.12.5** <https://github.com/Amanieu/parking_lot> — offered as `MIT OR Apache-2.0`: Copyright (c) 2016 The Rust Project Developers
 - **parking_lot_core 0.9.12** <https://github.com/Amanieu/parking_lot> — offered as `MIT OR Apache-2.0`: Copyright (c) 2016 The Rust Project Developers
 - **parsenic 0.2.1** <https://github.com/ardaku/parsenic> — offered as `Apache-2.0 OR BSL-1.0 OR MIT`: no copyright line in the package's license files
 - **pastey 0.2.3** <https://github.com/as1100k/pastey> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **pct-str 2.0.0** <https://github.com/timothee-haudebourg/pct-str> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
-- **pem 3.0.6** <https://github.com/jcreekmore/pem-rs.git>: Copyright (c) 2016 Jonathan Creekmore
+- **pem 4.0.0** <https://github.com/jcreekmore/pem-rs.git>: Copyright (c) 2016 Jonathan Creekmore
 - **pem-rfc7468 0.7.0** <https://github.com/RustCrypto/formats/tree/master/pem-rfc7468> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021 The RustCrypto Project Developers
 - **pem-rfc7468 1.0.0** <https://github.com/RustCrypto/formats> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021-2025 The RustCrypto Project Developers
 - **percent-encoding 2.3.2** <https://github.com/servo/rust-url/> — offered as `MIT OR Apache-2.0`: Copyright (c) 2013-2025 The rust-url developers
@@ -261,7 +254,6 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **ppv-lite86 0.2.21** <https://github.com/cryptocorrosion/cryptocorrosion> — offered as `MIT OR Apache-2.0`: Copyright 2019 The CryptoCorrosion Contributors; Copyright (c) 2019 The CryptoCorrosion Contributors
 - **presser 0.3.1** <https://github.com/EmbarkStudios/presser> — offered as `MIT OR Apache-2.0`: Copyright (c) 2019 Embark Studios
 - **primefield 0.14.0** <https://github.com/RustCrypto/elliptic-curves> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2024-2026 RustCrypto Developers
-- **primeorder 0.13.6** <https://github.com/RustCrypto/elliptic-curves/tree/master/primeorder> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2023 RustCrypto Developers
 - **primeorder 0.14.0** <https://github.com/RustCrypto/elliptic-curves> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2020-2023 RustCrypto Developers
 - **proc-macro-crate 3.5.0** <https://github.com/bkchr/proc-macro-crate> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **proc-macro-error 1.0.4** <https://gitlab.com/CreepySkeleton/proc-macro-error> — offered as `MIT OR Apache-2.0`: Copyright 2019-2020 CreepySkeleton <creepy-skeleton@yandex.ru>; Copyright (c) 2019-2020 CreepySkeleton
@@ -275,6 +267,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **r-efi 5.3.0** <https://github.com/r-efi/r-efi> — offered as `MIT OR Apache-2.0 OR LGPL-2.1-or-later`: no copyright line in the package's license files
 - **r-efi 6.0.0** <https://github.com/r-efi/r-efi> — offered as `MIT OR Apache-2.0 OR LGPL-2.1-or-later`: no copyright line in the package's license files
 - **radium 0.7.0** <https://github.com/bitvecto-rs/radium>: Copyright (c) 2019 kneecaw (Nika Layzell)
+- **rand 0.10.5** <https://github.com/rust-random/rand> — offered as `MIT OR Apache-2.0`: Copyright 2018 Developers of the Rand project; Copyright (c) 2014 The Rust Project Developers
 - **rand 0.8.8** <https://github.com/rust-random/rand> — offered as `MIT OR Apache-2.0`: Copyright 2018 Developers of the Rand project; Copyright (c) 2014 The Rust Project Developers
 - **rand 0.9.5** <https://github.com/rust-random/rand> — offered as `MIT OR Apache-2.0`: Copyright 2018 Developers of the Rand project; Copyright (c) 2014 The Rust Project Developers
 - **rand_chacha 0.3.1** <https://github.com/rust-random/rand> — offered as `MIT OR Apache-2.0`: Copyright 2018 Developers of the Rand project; Copyright (c) 2014 The Rust Project Developers
@@ -302,7 +295,6 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **regex-automata 0.4.18** <https://github.com/rust-lang/regex> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 The Rust Project Developers
 - **regex-syntax 0.8.11** <https://github.com/rust-lang/regex> — offered as `MIT OR Apache-2.0`: Copyright (c) 2014 The Rust Project Developers
 - **renderdoc-sys 1.1.0** <https://github.com/ebkalderon/renderdoc-rs> — offered as `MIT OR Apache-2.0`: Copyright (c) 2022 Eyal Kalderon
-- **rfc6979 0.4.0** <https://github.com/RustCrypto/signatures/tree/master/rfc6979> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2022 RustCrypto Developers
 - **rfc6979 0.6.0** <https://github.com/RustCrypto/signatures> — offered as `Apache-2.0 OR MIT`: Copyright 2018-2022 RustCrypto Developers; Copyright (c) 2018-2026 RustCrypto Developers
 - **riff 2.0.0** <https://github.com/frabert/riff>: Copyright 2018 Francesco Bertolaccini
 - **rle-decode-fast 1.0.3** <https://github.com/WanzenBug/rle-decode-helper> — offered as `MIT OR Apache-2.0`: Copyright 2019 Moritz "WanzenBug" Wanzenböck
@@ -316,7 +308,6 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **schemars 0.9.0** <https://github.com/GREsau/schemars>: Copyright (c) 2019 Graham Esau
 - **schemars 1.2.2** <https://github.com/GREsau/schemars>: Copyright (c) 2019 Graham Esau
 - **scopeguard 1.2.0** <https://github.com/bluss/scopeguard> — offered as `MIT OR Apache-2.0`: Copyright (c) 2016-2019 Ulrik Sverdrup "bluss" and scopeguard developers
-- **sec1 0.7.3** <https://github.com/RustCrypto/formats/tree/master/sec1> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021-2022 The RustCrypto Project Developers
 - **sec1 0.8.1** <https://github.com/RustCrypto/formats> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2021-2026 The RustCrypto Project Developers
 - **semver 1.0.28** <https://github.com/dtolnay/semver> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **serde 1.0.229** <https://github.com/serde-rs/serde> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
@@ -382,7 +373,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **tracing 0.1.44** <https://github.com/tokio-rs/tracing>: Copyright (c) 2019 Tokio Contributors
 - **tracing-core 0.1.36** <https://github.com/tokio-rs/tracing>: Copyright (c) 2019 Tokio Contributors
 - **traitful 0.3.0** <https://github.com/ardaku/traitful> — offered as `Apache-2.0 OR BSL-1.0 OR MIT`: no copyright line in the package's license files
-- **typed-path 0.12.3** <https://github.com/chipsenkbeil/typed-path> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
+- **typed-path 0.13.0** <https://github.com/chipsenkbeil/typed-path> — offered as `MIT OR Apache-2.0`: no copyright line in the package's license files
 - **typenum 1.20.1** <https://github.com/paholg/typenum> — offered as `MIT OR Apache-2.0`: Copyright 2014 Paho Lurie-Gregg; Copyright (c) 2014 Paho Lurie-Gregg
 - **unarray 0.1.4** <https://github.com/cameron1024/unarray> — offered as `MIT OR Apache-2.0`: Copyright (c) [year] [fullname]
 - **unicode-ident 1.0.26** <https://github.com/dtolnay/unicode-ident> — offered as `(MIT OR Apache-2.0) AND Unicode-3.0`: Copyright © 1991-2023 Unicode, Inc.
@@ -436,7 +427,7 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **zerocopy-derive 0.8.57** <https://github.com/google/zerocopy> — offered as `BSD-2-Clause OR Apache-2.0 OR MIT`: Copyright 2023 The Fuchsia Authors; Copyright 2019 The Fuchsia Authors.
 - **zeroize 1.9.0** <https://github.com/RustCrypto/utils> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2018-2026 The RustCrypto Project Developers
 - **zeroize_derive 1.5.0** <https://github.com/RustCrypto/utils> — offered as `Apache-2.0 OR MIT`: Copyright (c) 2019-2026 The RustCrypto Project Developers
-- **zip 8.6.0** <https://github.com/zip-rs/zip2>: Copyright (c) 2014 Mathijs van de Nes
+- **zip 9.9.0** <https://github.com/zip-rs/zip2>: Copyright (c) 2014 Mathijs van de Nes
 - **zmij 1.0.23** <https://github.com/dtolnay/zmij>: no copyright line in the package's license files
 - **zune-core 0.5.3** <https://github.com/etemesi254/zune-image> — offered as `MIT OR Apache-2.0 OR Zlib`: Copyright (c) zune-image developers
 - **zune-jpeg 0.5.15** <https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg> — offered as `MIT OR Apache-2.0 OR Zlib`: Copyright (c) zune-image developers
@@ -463,12 +454,13 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **zerovec 0.11.8** <https://github.com/unicode-org/icu4x>: Copyright © 2020-2024 Unicode, Inc.
 - **zerovec-derive 0.11.6** <https://github.com/unicode-org/icu4x>: Copyright © 2020-2024 Unicode, Inc.
 
-### Apache-2.0 (13)
+### Apache-2.0 (14)
 
 - **ciborium 0.2.2** <https://github.com/enarx/ciborium>: no copyright line in the package's license files
 - **ciborium-io 0.2.2** <https://github.com/enarx/ciborium>: no copyright line in the package's license files
 - **ciborium-ll 0.2.2** <https://github.com/enarx/ciborium>: no copyright line in the package's license files
 - **codespan-reporting 0.13.1** <https://github.com/brendanzab/codespan>: no copyright line in the package's license files
+- **constant_time_eq 0.6.2** <https://codeberg.org/cesarb/constant_time_eq> — offered as `CC0-1.0 OR MIT-0 OR Apache-2.0`: no copyright line in the package's license files
 - **coset 0.4.2** <https://github.com/google/coset>: no copyright line in the package's license files
 - **extfmt 0.2.0** <https://github.com/Gilnaa/extfmt>: no copyright line in the package's license files
 - **flagset 0.4.7** <https://github.com/enarx/flagset>: no copyright line in the package's license files
@@ -485,8 +477,8 @@ lapstack is free software under the MIT license (`LICENSE`). It is built from th
 - **alloc-stdlib 0.2.4** <https://github.com/dropbox/rust-alloc-no-stdlib>: no copyright line in the package's license files
 - **bcder 0.7.7** <https://github.com/nlnetlabs/bcder>: Copyright (c) 2018, NLnet Labs. All rights reserved.
 - **brotli 7.0.0** <https://github.com/dropbox/rust-brotli> — offered as `BSD-3-Clause AND MIT`: Copyright (c) 2016 Dropbox, Inc.; Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
-- **curve25519-dalek 4.1.3** <https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek>: Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.; Copyright (c) 2016-2021 Henry de Valence. All rights reserved.; Copyright (c) 2012 The Go Authors. All rights reserved.
-- **ed25519-dalek 2.2.0** <https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek>: Copyright (c) 2017-2019 isis agora lovecruft. All rights reserved.
+- **curve25519-dalek 5.1.0** <https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek>: Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.; Copyright (c) 2016-2021 Henry de Valence. All rights reserved.; Copyright (c) 2025-2026 The Beneficial AI Foundation. All rights reserved.
+- **ed25519-dalek 3.0.0** <https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek>: Copyright (c) 2017-2019 isis agora lovecruft. All rights reserved.
 - **subtle 2.6.1** <https://github.com/dalek-cryptography/subtle>: Copyright (c) 2016-2017 Isis Agora Lovecruft, Henry de Valence. All rights reserved.; Copyright (c) 2016-2024 Isis Agora Lovecruft. All rights reserved.
 
 ### Zlib (3)
