@@ -15,7 +15,7 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 lapstack-core = { path = "../lapstack-core", features = ["wgpu"] }
 image.workspace = true
-wgpu = { version = "30", default-features = false, features = ["webgpu", "wgsl"] }
+wgpu = { version = "31", default-features = false, features = ["webgpu", "wgsl"] }
 wasm-bindgen = "0.2.128"
 wasm-bindgen-futures = "0.4"
 js-sys = "0.3"
