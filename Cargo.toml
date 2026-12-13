@@ -23,7 +23,7 @@ image = { version = "0.25", default-features = false, features = ["png", "jpeg",
 rayon = "1.10"
 # GPU (optional): dynamic-loading = dlopen libcuda/libnvrtc at runtime (no CUDA at
 # build time; NixOS-friendly). Enable with `--features gpu`.
-cudarc = { version = "0.16", default-features = false, features = ["driver", "nvrtc", "cuda-12050", "dynamic-loading"] }
+cudarc = { version = "0.19", default-features = false, features = ["driver", "nvrtc", "cuda-12050", "dynamic-loading"] }
 
 [profile.release]
 opt-level = 3
