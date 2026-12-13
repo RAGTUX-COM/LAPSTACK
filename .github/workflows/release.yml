@@ -11,6 +11,7 @@
 #     Windows, disk images for both macOS architectures. These are not code
 #     signed or notarized: Windows SmartScreen and macOS Gatekeeper warn before
 #     a first launch.
+# Every asset does carry a build provenance attestation: see the release job.
 # The assets go on the release for the tag: the one made in the GitHub UI, as it
 # is, or a new published one when none exists yet.
 #   git tag v0.1.0 && git push origin v0.1.0
@@ -176,12 +177,25 @@ jobs:
     name: draft release
     needs: [cli, lightroom, desktop]
     runs-on: ubuntu-latest
+    # Only this job signs: id-token mints the OIDC token Sigstore certifies, and attestations
+    # stores the result on the repository.
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
     steps:
       - uses: actions/download-artifact@v4
         with:
           path: assets
           merge-multiple: true
       - run: ls -l assets
+      # Every asset the release carries gets a build provenance attestation, signed through
+      # GitHub's Sigstore instance and tied to this workflow run and commit. Check a download with
+      #   gh attestation verify <file> --repo RAGTUX-COM/LAPSTACK
+      - name: Attest build provenance
+        uses: actions/attest@v4
+        with:
+          subject-path: assets/*
       - uses: softprops/action-gh-release@v2
         with:
           fail_on_unmatched_files: true
