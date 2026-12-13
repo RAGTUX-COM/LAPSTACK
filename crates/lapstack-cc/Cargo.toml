@@ -15,7 +15,7 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 c2pa = { version = "0.90", default-features = false, features = ["rust_native_crypto"] }
 x509-cert = { version = "0.2", default-features = false, features = ["builder", "pem", "std"] }
-p256 = { version = "0.13", default-features = false, features = ["ecdsa", "pem", "pkcs8", "std"] }
+p256 = { version = "0.14", default-features = false, features = ["ecdsa", "pem", "pkcs8", "std"] }
 const-oid = { version = "0.9", features = ["db"] }
 rand_core = { version = "0.6", features = ["getrandom"] }
 wasm-bindgen = "0.2.128"
