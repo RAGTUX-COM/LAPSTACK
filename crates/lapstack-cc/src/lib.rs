@@ -13,28 +13,57 @@ use std::time::Duration;
 
 use c2pa::{Builder, create_signer, crypto::raw_signature::SigningAlg};
 use p256::ecdsa::{DerSignature, SigningKey};
+use p256::elliptic_curve::Generate;
 use p256::pkcs8::EncodePrivateKey;
 use wasm_bindgen::prelude::*;
-use x509_cert::builder::{Builder as _, CertificateBuilder, Profile};
+use x509_cert::builder::profile::BuilderProfile;
+use x509_cert::builder::{self, Builder as _, CertificateBuilder};
+use x509_cert::certificate::TbsCertificate;
 use x509_cert::der::asn1::{GeneralizedTime, UtcTime};
 use x509_cert::der::pem::LineEnding;
 use x509_cert::der::EncodePem;
-use x509_cert::ext::pkix::ExtendedKeyUsage;
+use x509_cert::ext::pkix::{AuthorityKeyIdentifier, BasicConstraints, ExtendedKeyUsage, KeyUsage, KeyUsages, SubjectKeyIdentifier};
+use x509_cert::ext::{Extension, ToExtension};
 use x509_cert::name::Name;
 use x509_cert::serial_number::SerialNumber;
-use x509_cert::spki::SubjectPublicKeyInfoOwned;
+use x509_cert::spki::{SubjectPublicKeyInfoOwned, SubjectPublicKeyInfoRef};
 use x509_cert::time::{Time, Validity};
 
 fn js<E: std::fmt::Display>(e: E) -> JsValue {
     JsValue::from_str(&e.to_string())
 }
 
+/// A self-signed end-entity certificate: the extensions x509-cert 0.2's
+/// `Profile::Leaf` gave (subject and authority key identifiers, not a CA,
+/// digital signature + non-repudiation), which 0.3 no longer has a profile for.
+struct Leaf(Name);
+
+impl BuilderProfile for Leaf {
+    fn get_issuer(&self, subject: &Name) -> Name {
+        subject.clone()
+    }
+
+    fn get_subject(&self) -> Name {
+        self.0.clone()
+    }
+
+    fn build_extensions(&self, spk: SubjectPublicKeyInfoRef<'_>, issuer_spk: SubjectPublicKeyInfoRef<'_>, tbs: &TbsCertificate) -> builder::Result<Vec<Extension>> {
+        let s = tbs.subject();
+        let mut x = Vec::new();
+        x.push(SubjectKeyIdentifier::try_from(spk)?.to_extension(s, &x)?);
+        x.push(AuthorityKeyIdentifier::try_from(issuer_spk)?.to_extension(s, &x)?);
+        x.push(BasicConstraints { ca: false, path_len_constraint: None }.to_extension(s, &x)?);
+        x.push(KeyUsage(KeyUsages::DigitalSignature | KeyUsages::NonRepudiation).to_extension(s, &x)?);
+        Ok(x)
+    }
+}
+
 /// A self-signed ES256 certificate for `name`, valid ten years from `now_secs`
 /// (unix time, passed in: wasm has no clock): `(cert_pem, key_pem)`.
 pub fn make_cert_pem(name: &str, now_secs: u64) -> Result<(String, String), String> {
     let e = |x: &dyn std::fmt::Display| x.to_string();
-    let key = SigningKey::random(&mut rand_core::OsRng);
-    let spki = SubjectPublicKeyInfoOwned::from_key(*key.verifying_key()).map_err(|x| e(&x))?;
+    let key = SigningKey::try_generate().map_err(|x| e(&x))?;
+    let spki = SubjectPublicKeyInfoOwned::from_key(key.verifying_key()).map_err(|x| e(&x))?;
     // the C2PA validator reads the signer's name from the Organization attribute
     let n: String = name
         .chars()
@@ -45,12 +74,11 @@ pub fn make_cert_pem(name: &str, now_secs: u64) -> Result<(String, String), Stri
     let subject = Name::from_str(&format!("CN={n},O={n}")).map_err(|x| e(&x))?;
     let not_before = Time::UtcTime(UtcTime::from_unix_duration(Duration::from_secs(now_secs.saturating_sub(600))).map_err(|x| e(&x))?);
     let not_after = Time::GeneralTime(GeneralizedTime::from_unix_duration(Duration::from_secs(now_secs + 10 * 365 * 86400)).map_err(|x| e(&x))?);
-    let validity = Validity { not_before, not_after };
+    let validity = Validity::new(not_before, not_after);
     let serial = SerialNumber::from(now_secs as u32);
-    let profile = Profile::Leaf { issuer: subject.clone(), enable_key_agreement: false, enable_key_encipherment: false };
-    let mut b = CertificateBuilder::new(profile, serial, validity, subject, spki, &key).map_err(|x| e(&x))?;
+    let mut b = CertificateBuilder::new(Leaf(subject), serial, validity, spki).map_err(|x| e(&x))?;
     b.add_extension(&ExtendedKeyUsage(vec![const_oid::db::rfc5280::ID_KP_EMAIL_PROTECTION])).map_err(|x| e(&x))?;
-    let cert = b.build::<DerSignature>().map_err(|x| e(&x))?;
+    let cert = b.build::<_, DerSignature>(&key).map_err(|x| e(&x))?;
     let cert_pem = cert.to_pem(LineEnding::LF).map_err(|x| e(&x))?;
     let key_pem = key.to_pkcs8_pem(LineEnding::LF).map_err(|x| e(&x))?.to_string();
     Ok((cert_pem, key_pem))

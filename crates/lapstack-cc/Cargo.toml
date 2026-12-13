@@ -14,10 +14,10 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 c2pa = { version = "0.90", default-features = false, features = ["rust_native_crypto"] }
-x509-cert = { version = "0.2", default-features = false, features = ["builder", "pem", "std"] }
-p256 = { version = "0.13", default-features = false, features = ["ecdsa", "pem", "pkcs8", "std"] }
-const-oid = { version = "0.9", features = ["db"] }
-rand_core = { version = "0.6", features = ["getrandom"] }
+x509-cert = { version = "0.3", default-features = false, features = ["builder", "pem", "std"] }
+p256 = { version = "0.14", default-features = false, features = ["ecdsa", "getrandom", "pem", "pkcs8", "std"] }
+const-oid = { version = "0.10", features = ["db"] }
 wasm-bindgen = "0.2.128"
-getrandom = { version = "0.3", features = ["wasm_js"] }
+getrandom = { version = "0.4", features = ["wasm_js"] }
+getrandom03 = { package = "getrandom", version = "0.3", features = ["wasm_js"] }
 getrandom02 = { package = "getrandom", version = "0.2", features = ["js"] }
