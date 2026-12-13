@@ -53,7 +53,7 @@ jobs:
             features: wgpu
             rawlib: liblapstack_raw.dylib
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -98,7 +98,7 @@ jobs:
             *)         tar czf "../$NAME.tar.gz" "$NAME" ;;
           esac
           ls -l ..
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: cli-${{ matrix.target }}
           path: |
@@ -110,7 +110,7 @@ jobs:
     name: Lightroom plugin
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Zip the plugin
         run: |
           set -euo pipefail
@@ -118,7 +118,7 @@ jobs:
           cp LICENSE lightroom/lapstack.lrplugin/LICENSE.txt
           cp lightroom/README.md lightroom/lapstack.lrplugin/README.md
           (cd lightroom && zip -r "../lapstack-lightroom-$V.zip" lapstack.lrplugin)
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: lightroom
           path: lapstack-lightroom-*.zip
@@ -138,14 +138,14 @@ jobs:
           - os: macos-latest
             args: --mac --x64 --arm64
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
       - uses: Swatinem/rust-cache@v2
         with:
           key: wasm
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Install wasm-bindgen-cli (the version of the wasm-bindgen crate)
@@ -163,7 +163,7 @@ jobs:
           npm install
           npx electron-builder ${{ matrix.args }} --publish never
           ls -l dist
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: desktop-${{ matrix.os }}
           path: |
@@ -184,7 +184,7 @@ jobs:
       id-token: write
       attestations: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: assets
           merge-multiple: true
